@@ -17,6 +17,10 @@ Pokémon Xenosaga Episode I is route stop 15 in Pokemon MuseAi Community by Git-
 
 <p align="center">
   <img src="assets/cover.svg" alt="Pokémon Xenosaga Episode I cover: KOS-MOS, gold monolith." width="960">
+
+## Gallery
+
+![Pokémon Xenosaga Episode I gallery card](assets/gallery.svg)
 </p>
 
 Patch-only when available. Bring your own clean game copy. No ROM is hosted or included in this repository.
